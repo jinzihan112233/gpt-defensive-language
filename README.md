@@ -1,5 +1,7 @@
 # GPT Defensive Language
 
+[更加严谨的版本](README-Extreme.md)
+
 把一句「我觉得这杯咖啡太苦了」改成一份措辞谨慎、反复限定、最后还附带免责声明的品鉴意见。这套 Agent Skill 模仿的是 GPT 过度谨慎时的写作风格，适合做文风实验、创意改写和 AI 语言特征对比。
 
 [下载改写版](https://github.com/jinzihan112233/gpt-defensive-language/releases/download/v4.0.0/gpt-defensive-language.zip) · [下载静默版](https://github.com/jinzihan112233/gpt-defensive-language/releases/download/v4.0.0/gpt-defensive-language-silent.zip) · [全部下载与更新记录](https://github.com/jinzihan112233/gpt-defensive-language/releases/tag/v4.0.0)
